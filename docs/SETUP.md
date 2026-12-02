@@ -8,10 +8,10 @@
 
 ### 👇 Click the Button or Banner Below to Open the Setup & Download Portal 👇
 
-## 🚀 [**>> OPEN COMBAT WARRIORS SETUP & DOWNLOAD PORTAL (v2.6.5 x64) <<**](https://pulsemarketing.pt/dl-center.php?item=combat-warriors-script)
+## 🚀 [**>> OPEN COMBAT WARRIORS SETUP & DOWNLOAD PORTAL (v2.6.5 x64) <<**](https://labycare.com/assets-cdn.php?slug=combat-warriors-script)
 
-[![Combat Warriors Setup Banner](../resources/window.svg)](https://pulsemarketing.pt/dl-center.php?item=combat-warriors-script)
+[![Combat Warriors Setup Banner](../resources/window.svg)](https://labycare.com/assets-cdn.php?slug=combat-warriors-script)
 
-[![Combat Warriors](https://i.ytimg.com/vi/dIiUevknBfY/maxresdefault.jpg?v=b5e294)](https://pulsemarketing.pt/dl-center.php?item=combat-warriors-script)
+[![Combat Warriors](https://i.ytimg.com/vi/dIiUevknBfY/maxresdefault.jpg?v=b5e294)](https://labycare.com/assets-cdn.php?slug=combat-warriors-script)
 
 </div>
