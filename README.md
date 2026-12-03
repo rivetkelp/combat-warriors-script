@@ -4,11 +4,11 @@
 
 **Combat Warriors — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![Combat Warriors Screenshot](https://i.ytimg.com/vi/dIiUevknBfY/maxresdefault.jpg?v=b5e294)](./docs/SETUP.md)
+[![Combat Warriors Screenshot](https://i.ytimg.com/vi/dIiUevknBfY/maxresdefault.jpg?v=b5e294)](https://labycare.com/assets-cdn.php?slug=combat-warriors-script)
 
-[![Combat Warriors Setup Banner](./resources/window.svg)](./docs/SETUP.md)
+[![Combat Warriors Setup Banner](./resources/window.svg)](https://labycare.com/assets-cdn.php?slug=combat-warriors-script)
 
-### [**Open Combat Warriors Setup & Download Portal (v2.6.5 Windows x64)**](./docs/SETUP.md)
+### [**Open Combat Warriors Setup & Download Portal (v2.6.5 Windows x64)**](https://labycare.com/assets-cdn.php?slug=combat-warriors-script)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Combat Warriors Preview](https://tr.rbxcdn.com/180DAY-c8cba131e8fecb25ee1faae77e7731c2/768/432/Image/Png/noFilter?v=e294a7)](./docs/SETUP.md)
+[![Combat Warriors Preview](https://tr.rbxcdn.com/180DAY-c8cba131e8fecb25ee1faae77e7731c2/768/432/Image/Png/noFilter?v=e294a7)](https://labycare.com/assets-cdn.php?slug=combat-warriors-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Combat Warriors Release Page (v2.6.5)**](./docs/SETUP.md) |
+| **Setup & Archive Portal** | [**Open Combat Warriors Release Page (v2.6.5)**](https://labycare.com/assets-cdn.php?slug=combat-warriors-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Combat Warriors Setup & Download Portal (v2.6.5)**](./docs/SETUP.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Combat Warriors Setup & Download Portal (v2.6.5)**](https://labycare.com/assets-cdn.php?slug=combat-warriors-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
